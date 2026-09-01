@@ -255,3 +255,75 @@ body {
 }
 
 /* INTRO SCREEN END ☝️☝️ */
+
+
+
+.dibba {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    display: flex;
+    justify-content: end;
+}
+
+.icon {
+    height: 50px;
+    width: 50px;
+    background-color: rgb(0, 0, 0, 0);
+    color: aliceblue;
+    border: none;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: ease-in-out 0.3s
+}
+
+.icon:hover {
+    transform: scale(1.1);
+    background-color: rgb(1, 0, 35);
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.menu {
+    position: absolute;
+    right: 0;
+    bottom: 65px;
+
+    width: 220px;
+    padding: 1rem;
+
+    background-color: rgb(20, 15, 50);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+
+    opacity: 0;
+    transform: translateY(15px) scale(0.95);
+    pointer-events: none;
+
+    transition: ease-in-out 0.3s;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+}
+
+.menu h2 {
+    color: blueviolet;
+    margin-bottom: 1rem;
+}
+
+.menu p {
+    padding: 0.7rem;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.menu p:hover {
+    background-color: rgb(98, 0, 255);
+}
